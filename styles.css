@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    height: auto;
+    background-color: beige;
+}
+header{
+    background-color: #97692c;
+    color: white;
+    padding: 20px 30px;
+    text-align: center;
+}
+header h1{
+    font-weight: 400;
+    font-size: 2rem;
+}
+header p{
+    text-align: left;
+ }
+ .error{
+    display:block;
+    margin-bottom: 8px;
+    color:red;
+    font-size: 14px;
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca</title>
+    
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+    <header>
+        <h1>Biblioteca personal</h1>
+        <input type="text" id="busqueda" placeholder="Buscar">
+        <p>En este espacio podras registrar tus libros leidos y por leer.</p>
+    </header>
+
+    <main>
+<form action="" method="post" id="formulario">
+<h2>Agregar libro</h2>
+
+ <label for="title">Título:</label>
+    <input type="text" id="title" name="title" 
+    placeholder="Título">
+    <span id="errorTitle" class="error"></span>
+<br>
+<label for="autor">Autor:</label>
+<input type="text" id="autor" name="autor"
+placeholder="Autor">
+<span id="errorAutor" class="error"></span>
+<br>
+ <label for="gender">Género:</label>
+    <select name="gender" id="gender">
+        <option value="Cuento"> Cuento</option>
+        <option value="Novela"> Novela</option>
+        <option value="Ciencia ficción"> Ciencia ficción</option>
+        <option value="Biografía">Biografía </option>
+        <option value="Poesía"> Poesía</option>
+        <option value="Romance"> Romance</option>
+        <option value="Terror"> Terror</option>
+        <br><br>
+        <br>
+        <label for="year">Año:</label>
+    <input type="number" id="year" name="year" min="1000" max="2026"
+    placeholder="Año">
+    <span id="errorYear" class="error"></span>
+    <br>
+    <br>
+ <button type="submit"> Guardar</button>
+    <button type="reset"> Limpiar</button>
+
+ <script src="validador.js"></script>
+</form>
+    </main>
+
+   <footer></footer> 
+</body>
+</html>
